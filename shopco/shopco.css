@@ -1,0 +1,141 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    border: 0;
+    letter-spacing: 1px;
+}
+.nav_bar{
+    background: white;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+}
+.search_icon_wrapper{
+    background: rgb(241, 240, 240);
+    border-radius: 30px;
+    padding:  1% 15% 1% 1%;
+}
+input{
+    background: transparent;
+}
+a{
+    color: black;
+    text-decoration: none;
+}
+.section_one{
+    background: #f2f0f1;
+    height: 100vh;
+    width: 100%;
+}
+.subsection_one{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    column-gap: 20px;
+    justify-content: center;
+    align-items: center;
+    padding: 4% 6%;
+}
+.text_wrap{
+    /* height: 80vh; */
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    row-gap: 30px;
+    
+}
+.count{
+    display: flex;
+    justify-content: space-between;
+}
+h1{
+    font-size: 4rem;
+    font-weight: 700 ;
+    line-height: 55px;
+}
+button{
+    background: #000;
+   width: fit-content;
+    color: white;
+     padding: 2% 6%;
+     border-radius: 20px;
+}
+.right{
+    /* height: 80vh; */
+    width: 50%;
+    display: flex;
+   
+}
+.image{
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    height: 80%;
+    width: 35%;
+    /* padding: 0 50px; */
+}
+.svg_right{
+    position: absolute;
+    right: 0;
+}
+
+
+
+
+
+
+.section_two{
+    height: 20vh;
+    background: #000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2% 4%;
+}
+
+.section_three{
+    /* height: 100vh; */
+    padding: 1%;
+    
+}
+
+.card{
+    padding: 2%;
+    width: 200px;
+   
+    display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+    
+}
+.one{
+    width: 100%;
+    border-radius: 15px;
+}
+.star_rating{
+    display: flex;
+    gap: 10px;
+}
+
+ .para_one{
+    font-weight: 1000;
+ } 
+ .prices{
+   display: flex;
+   gap: 10px;
+ } 
+ .initial_price, .rating{
+    color: rgb(221, 210, 210);
+ } 
+
+ .new_arrivals{
+    display: grid;
+    grid-template-columns: repeat(4,0fr);
+    justify-content: center;
+    gap: 40px;
+ }
+ .first_header{
+    text-align: center;
+ }
